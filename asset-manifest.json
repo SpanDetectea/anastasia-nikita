@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/anastasia-nikita/static/css/main.1291e136.css",
+    "main.js": "/anastasia-nikita/static/js/main.d83845a6.js",
+    "static/js/453.4620b276.chunk.js": "/anastasia-nikita/static/js/453.4620b276.chunk.js",
+    "static/media/main.WEBP": "/anastasia-nikita/static/media/main.262cf93804450879b5a4.WEBP",
+    "static/media/rings.png": "/anastasia-nikita/static/media/rings.b42017464ce764e228ab.png",
+    "static/media/church.png": "/anastasia-nikita/static/media/church.c2c7de54afaa9c7a7553.png",
+    "index.html": "/anastasia-nikita/index.html",
+    "main.1291e136.css.map": "/anastasia-nikita/static/css/main.1291e136.css.map",
+    "main.d83845a6.js.map": "/anastasia-nikita/static/js/main.d83845a6.js.map",
+    "453.4620b276.chunk.js.map": "/anastasia-nikita/static/js/453.4620b276.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1291e136.css",
+    "static/js/main.d83845a6.js"
+  ]
+}
