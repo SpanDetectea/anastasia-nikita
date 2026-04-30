@@ -1,8 +1,8 @@
 {
-  "name": "wedding",
+  "name": "anastasia-nikita",
   "version": "0.1.0",
   "private": true,
-  "homepage": "http://spandetectea.github.io/wedding",
+  "homepage": "http://spandetectea.github.io/anastasia-nikita",
   "dependencies": {
     "@formspree/react": "^2.5.1",
     "@pbe/react-yandex-maps": "^1.2.5",
