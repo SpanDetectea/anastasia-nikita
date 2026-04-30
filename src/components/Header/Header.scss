@@ -1,0 +1,48 @@
+.header {
+    background-image: url("../../assets/images/main.WEBP");
+    border: 80px solid #FFFFFF;
+    background-position-y: 25%;
+    background-position-x: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+    background-clip: content-box;
+    @media screen and (max-width: 640px) {
+        border: 10px solid #FFFFFF;
+        background-position-x: left;
+    }
+    &__menu {
+        height: 80px;
+        background-color: #ffffff;
+    }
+    &__timer {
+        position: relative;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: center;
+        top: 97vh;
+        max-width: 40%;
+        border-radius: 15px;
+        margin: 0 auto;
+        
+        @media screen and (max-width: 870px) {
+            max-width: 60%;
+        }
+        @media screen and (max-width: 640px) {
+            max-width: 100%;
+            border-radius: 0;
+        }
+
+        &__element {
+            display: flex;
+            flex-direction: column;
+            margin: 0 5px;
+            padding: 2%;
+            &__number {
+                text-align: center;
+                font-size: 1.9em;
+            }
+        }
+    }
+}
